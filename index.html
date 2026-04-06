@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- displays
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Stats preview card component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 0.6875rem;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body class="bg-black flex justify-center items-center min-h-screen">
+    <div style="width: 1000px; height: 500px" class="cont bg-blue-900 flex">
+      <div
+        style="width: 50%; height: 100%"
+        class="left p-15 flex flex-col gap-y-25"
+      >
+        <div class="top flex flex-col gap-6">
+          <h1 style="font-size: 37px; line-height: normal" class="text-white">
+            <b
+              >Get insights that help <br />
+              your business grow.</b
+            >
+          </h1>
+          <p class="text-gray-300">
+            Discover the benefits of data analytics and make <br />
+            better decisions regarding revenue, customer <br />
+            experience, and overall efficiency.
+          </p>
+        </div>
+        <div class="row flex flex-row gap-x-15">
+          <div class="rc flex flex-col">
+            <p style="font-size: 26px" class="text-white">10k+</p>
+            <p class="text-gray-300">COMPANIES</p>
+          </div>
+          <div class="rc flex flex-col">
+            <p style="font-size: 26px" class="text-white">314</p>
+            <p class="text-gray-300">TEMPLATES</p>
+          </div>
+          <div class="rc flex flex-col">
+            <p style="font-size: 26px" class="text-white">12M+</p>
+            <p class="text-gray-300">QUERIES</p>
+          </div>
+        </div>
+      </div>
+      <div
+        style="
+          background-image: url(&quot;images/image-header-desktop.jpg&quot;);
+          background-size: cover;
+          background-position: center;
+          width: 50%;
+          height: 100%;
+        "
+        class="right"
+      >
+        <div
+          style="opacity: 0.5; width: 100%; height: 100%"
+          class="box bg-purple-500"
+        ></div>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!-- Get insights that help your business grow.
+
+  Discover the benefits of data analytics and make better decisions regarding revenue, customer 
+  experience, and overall efficiency.
+
+  10k+ companies
+  314 templates
+  12m+ queries -->
